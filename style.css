@@ -1,0 +1,124 @@
+/* Task 0: Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #333;
+  color: white;
+  padding: 10px 20px;
+}
+.nav-links {
+  display: flex;
+  gap: 15px;
+}
+.nav-links a {
+  color: white;
+  text-decoration: none;
+}
+
+/* Task 1: Card Row */
+.card-row {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+.card {
+  flex: 1;
+  background: #f2f2f2;
+  padding: 15px;
+  text-align: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+.card img {
+  width: 100%;
+  height: auto;
+}
+
+/* Task 2: Grid Layout */
+.layout-grid {
+  display: grid;
+  grid-template-areas:
+    "header header"
+    "sidebar main"
+    "footer footer";
+  grid-template-columns: 200px 1fr;
+  grid-template-rows: 60px 200px 60px;
+  gap: 10px;
+  margin: 20px;
+}
+.grid-header { grid-area: header; background: #ccc; text-align: center; }
+.grid-sidebar { grid-area: sidebar; background: #ddd; }
+.grid-main { grid-area: main; background: #eee; }
+.grid-footer { grid-area: footer; background: #ccc; text-align: center; }
+
+/* Task 3: Gallery */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin: 20px;
+}
+.img-box {
+  position: relative;
+}
+.img-box img {
+  width: 100%;
+  display: block;
+}
+.img-box span {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0,0,0,0.6);
+  color: white;
+  text-align: center;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+.img-box:hover span {
+  opacity: 1;
+}
+
+/* Task 4: Portfolio */
+.portfolio {
+  display: flex;
+  flex-direction: column;
+}
+.portfolio-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #444;
+  color: white;
+  padding: 10px 20px;
+}
+.portfolio-main {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+  padding: 20px;
+}
+.projects {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.project-card {
+  background: #fafafa;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border: 1px solid #ddd;
+}
+.portfolio-footer {
+  background: #444;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
